@@ -1,0 +1,8 @@
+{
+    "name": "bishoy/webhook",
+    "description": "Webhook project",
+    "require": {
+        "google/cloud-dialogflow": "^2.3",
+        "google/cloud-dialogflow-cx": "^0.10.1"
+    }
+}

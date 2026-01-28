@@ -1,0 +1,4 @@
+vendor/
+service-account-key.json
+webhook.log
+.DS_Store

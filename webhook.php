@@ -8,12 +8,20 @@ require_once __DIR__ . '/helpers.php';
 // Set JSON response header
 header('Content-Type: application/json');
 
+// Enable error logging for debugging
+if ($config['debug'] ?? false) {
+    error_reporting(E_ALL);
+    ini_set('display_errors', 1);
+}
+
 // Log incoming request
 logMessage("=== New webhook received ===", $config);
+logMessage("Method: " . $_SERVER['REQUEST_METHOD'], $config);
+logMessage("URI: " . $_SERVER['REQUEST_URI'], $config);
 
 // Get incoming webhook data
 $input = file_get_contents('php://input');
-logMessage("Raw input: " . $input, $config);
+logMessage("Raw input: " . substr($input, 0, 500), $config);
 
 // Decode JSON
 $data = json_decode($input, true);
@@ -21,9 +29,12 @@ $data = json_decode($input, true);
 if (!$data) {
     logMessage("ERROR: Invalid JSON received", $config);
     http_response_code(400);
-    echo json_encode(['error' => 'Invalid JSON']);
+    echo json_encode(['error' => 'Invalid JSON', 'raw_input' => substr($input, 0, 100)]);
     exit;
 }
+
+// Log parsed data
+logMessage("Parsed data - Event: " . ($data['event'] ?? 'none') . ", Type: " . ($data['message_type'] ?? 'none'), $config);
 
 // Check if this is an incoming message
 if (!isset($data['message_type']) || $data['message_type'] !== 'incoming') {

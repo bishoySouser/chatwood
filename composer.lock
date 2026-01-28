@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "edd053315ce219b6446e90774c16b056",
+    "content-hash": "64c24d8f97106bd34f6ad9e600e31467",
     "packages": [
         {
             "name": "brick/math",
@@ -193,21 +193,21 @@
         },
         {
             "name": "google/cloud-dialogflow",
-            "version": "v2.3.0",
+            "version": "v1.17.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/google-cloud-php-dialogflow.git",
-                "reference": "d2692b1e5eca690d95856af44b1377768cf8309a"
+                "reference": "a485d1c71c0a9a35b6d676967729241b584cc5c3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/google-cloud-php-dialogflow/zipball/d2692b1e5eca690d95856af44b1377768cf8309a",
-                "reference": "d2692b1e5eca690d95856af44b1377768cf8309a",
+                "url": "https://api.github.com/repos/googleapis/google-cloud-php-dialogflow/zipball/a485d1c71c0a9a35b6d676967729241b584cc5c3",
+                "reference": "a485d1c71c0a9a35b6d676967729241b584cc5c3",
                 "shasum": ""
             },
             "require": {
-                "google/gax": "^1.38.0",
-                "php": "^8.1"
+                "google/gax": "^1.36.0",
+                "php": "^8.0"
             },
             "require-dev": {
                 "google/cloud-core": "^1.52.7",
@@ -237,9 +237,9 @@
             ],
             "description": "Google Cloud Dialogflow Client for PHP",
             "support": {
-                "source": "https://github.com/googleapis/google-cloud-php-dialogflow/tree/v2.3.0"
+                "source": "https://github.com/googleapis/google-cloud-php-dialogflow/tree/v1.17.2"
             },
-            "time": "2025-12-13T02:51:17+00:00"
+            "time": "2024-12-12T21:15:35+00:00"
         },
         {
             "name": "google/cloud-dialogflow-cx",
@@ -1439,7 +1439,9 @@
     "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
-    "platform": {},
+    "platform": {
+        "php": ">=8.0"
+    },
     "platform-dev": {},
     "plugin-api-version": "2.6.0"
 }

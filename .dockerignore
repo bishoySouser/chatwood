@@ -1,0 +1,6 @@
+.git
+.gitignore
+README.md
+*.log
+vendor/
+service-account-key.json

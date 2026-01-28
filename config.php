@@ -19,5 +19,6 @@ return [
     ],
 
     // Logging
-    'log_file' => __DIR__ . '/webhook.log'
+    'log_file' => __DIR__ . '/webhook.log',
+    'debug' => true
 ];
